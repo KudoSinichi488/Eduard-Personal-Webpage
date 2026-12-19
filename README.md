@@ -1,2 +1,2 @@
-# Eduard-Personal-Webpage
+# EduardoLabrador
 INTRO TO COMPUTING PROJECT
